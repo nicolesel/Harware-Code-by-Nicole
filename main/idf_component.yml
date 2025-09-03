@@ -1,8 +1,8 @@
 ## IDF Component Manager Manifest File
 dependencies:
-  idf: "^5.5"
-  espressif/arduino-esp32: "^3.3.0"
-  bblanchon/ArduinoJson: "^6.21.5"
+  idf: ^5.5
+  espressif/arduino-esp32: ^3.3.0
+  bblanchon/ArduinoJson: ^6.21.5
 
   # # Put list of dependencies here
   # # For components maintained by Espressif:
@@ -15,3 +15,5 @@ dependencies:
   #   # `public` flag doesn't have an effect dependencies of the `main` component.
   #   # All dependencies of `main` are public by default.
   #   public: true
+  espressif/esp-tflite-micro: '*'
+  espressif/esp32-camera: '*'

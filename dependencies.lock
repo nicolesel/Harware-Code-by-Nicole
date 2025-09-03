@@ -178,6 +178,44 @@ dependencies:
       registry_url: https://components.espressif.com
       type: service
     version: 1.0.18
+  espressif/esp-nn:
+    component_hash: f4633a02f05fef53b80de65ade1f733ebdef637e4c8b8be4eb11f5e27f6d9f3e
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=4.2'
+    source:
+      registry_url: https://components.espressif.com
+      type: service
+    version: 1.1.2
+  espressif/esp-tflite-micro:
+    component_hash: ea1b56915132379ca32812f9229e6540eb677284e90da8a4147104c32d5a62c6
+    dependencies:
+    - name: espressif/esp-nn
+      registry_url: https://components.espressif.com
+      require: private
+      version: '>=1.1.1'
+    - name: idf
+      require: private
+      version: '>=4.4'
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 1.3.4
+  espressif/esp32-camera:
+    component_hash: b209707f12aff1683c5c9dfaff3fa60f0eca687f2bf74f133cdef68fbae86028
+    dependencies:
+    - name: espressif/esp_jpeg
+      registry_url: https://components.espressif.com
+      require: public
+      version: ^1.3.0
+    - name: idf
+      require: private
+      version: '>=5.1'
+    source:
+      registry_url: https://components.espressif.com/
+      type: service
+    version: 2.1.2
   espressif/esp_hosted:
     component_hash: 22b4d101d7757ae67826f9f6be19efcdad66a95071271e6559a705964652883c
     dependencies:
@@ -188,6 +226,16 @@ dependencies:
       registry_url: https://components.espressif.com
       type: service
     version: 2.3.2
+  espressif/esp_jpeg:
+    component_hash: defb83669293cbf86d0fa86b475ba5517aceed04ed70db435388c151ab37b5d7
+    dependencies:
+    - name: idf
+      require: private
+      version: '>=5.0'
+    source:
+      registry_url: https://components.espressif.com
+      type: service
+    version: 1.3.1
   espressif/esp_modem:
     component_hash: b541c3f5765d3ba062c0d004b9ca6da6d0af908293421c2dbe046c537fb2a011
     dependencies:
@@ -275,7 +323,9 @@ dependencies:
 direct_dependencies:
 - bblanchon/ArduinoJson
 - espressif/arduino-esp32
+- espressif/esp-tflite-micro
+- espressif/esp32-camera
 - idf
-manifest_hash: 1b3d80acd56105ae6d648f98c4beeba33bf914e7e9c2dbfa0addff3995c329c9
+manifest_hash: fc5f33968c9a893aed443b436c7f6743bc385e3fa66242158c20280f0b5cd4cd
 target: esp32p4
 version: 2.0.0
